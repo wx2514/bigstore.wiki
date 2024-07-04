@@ -146,4 +146,7 @@ String sql = "select distinct(time)[10] from test_table where shuzi between 30 a
 ```
 
 
+# 警告
+1、分区字段数值不能为空
+
 
